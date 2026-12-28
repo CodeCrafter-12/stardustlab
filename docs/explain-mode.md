@@ -11,7 +11,7 @@ print(explain("parsec"))
 
 Built-in terms: `absolute_magnitude`, `apparent_magnitude`, `au`, `light_year`, `parsec`.
 
-<img src="https://raw.githubusercontent.com/Stardust-and-Space/stardustlab/main/assets/earth.gif" alt="Earth spinning" width="160" align="right">
+<img src="https://raw.githubusercontent.com/Stardust-and-Space/stardustlab/main/assets/earth.gif" alt="Earth spinning" width="160" align="center">
 
 ## Add your own term
 
