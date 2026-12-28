@@ -2,15 +2,15 @@
   <img src="https://raw.githubusercontent.com/Stardust-and-Space/stardustlab/main/assets/logo.png" alt="Orange cliffs of gas and dust in the Carina Nebula, seen by the Webb telescope" width="100%">
 </p>
 
-<h1 align="center">stardustlab</h1>
-
 <p align="center"><b>Explore, compare and visualise astronomical data. A Python workbench for people who look up and then want the numbers.</b></p>
 
 You saw a bright dot. Was it a planet? How far off is that star, really? And if the Sun shrank to a grapefruit, where would Neptune end up?
 
 Good. Bring those questions here.
 
-<img src="https://raw.githubusercontent.com/Stardust-and-Space/stardustlab/main/assets/earth.gif" alt="Earth spinning" width="160" align="right">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stardust-and-Space/stardustlab/main/assets/earth.gif" alt="Earth spinning" width="160" align="center">
+</p>
 
 stardustlab is an open source python library from [Stardust and Space](https://github.com/Stardust-and-Space), made for the love of all things space. Astronomy degree? Not needed. Curiosity will do, plus a little Python (which you can pick up as you go).
 
