@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If stardustlab helped your work, please cite it."
+title: "stardustlab"
+type: software
+authors: [{given-names: "Ali Ahmad", family-names: "Khan"}]
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Stardust-and-Space/stardustlab"
+keywords: [astronomy, space science, python, education]
