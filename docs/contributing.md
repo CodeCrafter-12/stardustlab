@@ -4,17 +4,17 @@ Everyone is welcome. You don't need an astronomy background.
 
 ## Ways to help
 
-- Report a bug or suggest an idea in [Issues](PASTE_REPOSITORY_LINK_HERE/issues).
+- Report a bug or suggest an idea in [Issues](https://github.com/Stardust-and-Space/stardustlab/issues).
 - Improve these docs.
 - Add an explanation or an example.
 - Update a dataset.
 
 ## Set up
 
-Fork the [repository](PASTE_REPOSITORY_LINK_HERE), then:
+Fork the [repository](https://github.com/Stardust-and-Space/stardustlab), then:
 
 ```bash
-git clone PASTE_YOUR_FORK_LINK_HERE
+git clone https://github.com/Stardust-and-Space/stardustlab
 cd stardustlab
 pip install -e ".[test]"
 pytest
