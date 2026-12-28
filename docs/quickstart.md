@@ -11,7 +11,7 @@ for star in brightest_stars(3):
     print(star["proper"], star["mag"])
 ```
 
-<img src="https://raw.githubusercontent.com/Stardust-and-Space/stardustlab/main/assets/earth.gif" alt="Earth spinning" width="160" align="right">
+<img src="https://raw.githubusercontent.com/Stardust-and-Space/stardustlab/main/assets/earth.gif" alt="Earth spinning" width="160" align="center">
 
 ## 2. Measure with light
 
